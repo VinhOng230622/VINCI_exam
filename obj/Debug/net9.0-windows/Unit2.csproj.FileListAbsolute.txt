@@ -1,0 +1,14 @@
+C:\Users\Acer\Unit2\bin\Debug\net9.0-windows\Unit2.exe
+C:\Users\Acer\Unit2\bin\Debug\net9.0-windows\Unit2.deps.json
+C:\Users\Acer\Unit2\bin\Debug\net9.0-windows\Unit2.runtimeconfig.json
+C:\Users\Acer\Unit2\bin\Debug\net9.0-windows\Unit2.dll
+C:\Users\Acer\Unit2\bin\Debug\net9.0-windows\Unit2.pdb
+C:\Users\Acer\Unit2\obj\Debug\net9.0-windows\Unit2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Acer\Unit2\obj\Debug\net9.0-windows\Unit2.AssemblyInfoInputs.cache
+C:\Users\Acer\Unit2\obj\Debug\net9.0-windows\Unit2.AssemblyInfo.cs
+C:\Users\Acer\Unit2\obj\Debug\net9.0-windows\Unit2.csproj.CoreCompileInputs.cache
+C:\Users\Acer\Unit2\obj\Debug\net9.0-windows\Unit2.dll
+C:\Users\Acer\Unit2\obj\Debug\net9.0-windows\refint\Unit2.dll
+C:\Users\Acer\Unit2\obj\Debug\net9.0-windows\Unit2.pdb
+C:\Users\Acer\Unit2\obj\Debug\net9.0-windows\Unit2.genruntimeconfig.cache
+C:\Users\Acer\Unit2\obj\Debug\net9.0-windows\ref\Unit2.dll
